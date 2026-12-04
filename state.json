@@ -1,8 +1,8 @@
 {
   "tickers": {
     "SXRV.DE": {
-      "last_price": NaN,
-      "last_checked": "2026-12-04T07:26:58+00:00",
+      "last_price": 1430.5999755859375,
+      "last_checked": "2026-12-04T16:30:10+00:00",
       "below_low_alerted": false,
       "above_high_alerted": false
     }
